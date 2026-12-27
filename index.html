@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Prikenza: wedding invitation websites</title>
+<meta name="description" content="Eight wedding invitation websites from ₹499. Watch each one from start to end, open it on your phone, and order on WhatsApp.">
+<meta name="theme-color" content="#232323">
+<meta property="og:title" content="Prikenza: wedding invitation websites">
+<meta property="og:description" content="Eight designs from ₹499. Watch each one from start to end.">
+<link rel="icon" type="image/svg+xml" href="media/favicon.svg">
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#designs">Skip to the designs</a>
+
+<header class="top">
+  <a class="brand" href="#top"><img src="media/logo-wide.svg" alt="Prikenza" width="156" height="42"></a>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main">
+    <a href="#designs">Designs</a>
+    <a href="#prices">Prices</a>
+    <a href="#details">What we need</a>
+    <a class="nav-order" href="#order">Order</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="top">
+    <div class="hero-words">
+      <h1>Wedding invitations your guests <em>can step into.</em></h1>
+      <div class="hero-side">
+        <p>Eight invitation websites by Prikenza. Pick one, send us your details, and share the link on WhatsApp.</p>
+        <a class="btn hot" href="#designs">See the designs</a>
+      </div>
+    </div>
+    <div class="fan" id="fan"></div>
+  </section>
+
+  <section class="designs" id="designs" aria-labelledby="designs-title">
+    <h2 class="sr" id="designs-title">The eight designs</h2>
+    <div class="tabs" id="tabs" role="group" aria-label="Go to a design"></div>
+    <div class="rail" id="rail" tabindex="0" role="region" aria-label="Designs, slide sideways"></div>
+    <div class="steps">
+      <button type="button" id="prev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg><span></span></button>
+      <p id="where" aria-live="polite"></p>
+      <button type="button" id="next"><span></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+  </section>
+
+  <section class="guest" id="guest">
+    <div class="wrap guest-in">
+      <div>
+        <h2>Each guest is <em>invited by name</em></h2>
+        <p>With Premium, every family gets its own link. Their name is on the first screen when they open it. Try yours.</p>
+        <label for="gname">Guest or family name</label>
+        <input id="gname" type="text" maxlength="40" value="Patel Family" autocomplete="off">
+        <label for="gdesign">Design</label>
+        <select id="gdesign"></select>
+        <button class="btn" type="button" id="gopen">Open with this name</button>
+      </div>
+      <div class="chat" aria-label="Example WhatsApp message">
+        <div class="bubble">
+          <img id="gimg" alt="" width="480" height="1038">
+          <p>Dear <b id="gshow">Patel Family</b>,<br>With joy we invite you to our wedding. Please open your invitation.</p>
+          <span id="glink"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="prices wrap" id="prices">
+    <h2>Any design, <em>the same three prices</em></h2>
+    <div class="plans" id="plans"></div>
+  </section>
+
+  <section class="details" id="details">
+    <div class="wrap details-in">
+      <div class="details-head">
+        <h2>What to <em>send us</em></h2>
+        <p>Keep these ready and your invitation can be filled in one go.</p>
+        <label for="ddesign">Show the list for</label>
+        <select id="ddesign"></select>
+        <button class="btn line" type="button" id="dcopy">Copy this list</button>
+        <p class="note" id="dnote" aria-live="polite"></p>
+      </div>
+      <div>
+        <h3>For every invitation</h3>
+        <dl id="dbase"></dl>
+        <h3 id="dextra-title"></h3>
+        <dl id="dextra"></dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="how" id="how">
+    <h2>From your message <em>to your guests</em></h2>
+    <ol>
+      <li class="s1"><h3>Choose your design</h3><p>Pick a design and a plan. The first message is written for you.</p>
+        <div class="pic" aria-hidden="true"><img class="phone" src="media/viewer.jpg" alt=""><img class="phone" src="media/garden.jpg" alt=""><img class="phone" src="media/rajwada.jpg" alt=""></div></li>
+      <li class="s2"><h3>Send your details</h3><p>Names, functions, venue and photos, all in the WhatsApp chat.</p>
+        <div class="pic" aria-hidden="true"><span class="msg">Arjun and Saanvi</span><span class="msg">19 to 21 November 2027, Jaipur</span><span class="msg shots"><img src="media/how-photo-1.jpg" alt=""><img src="media/how-photo-2.jpg" alt=""><img src="media/how-photo-3.jpg" alt=""></span><span class="msg">Haldi is Saturday, 9 am. Wear yellow!</span></div></li>
+      <li class="s3"><h3>Check every line</h3><p>You see the link first. Read each name, date and time before anyone else.</p>
+        <div class="pic" aria-hidden="true"><div class="proof"><img src="media/how-check.jpg" alt=""><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12"/><path d="M6.5 12.5l3.6 3.6 7.4-7.8"/></svg><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12"/><path d="M6.5 12.5l3.6 3.6 7.4-7.8"/></svg><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12"/><path d="M6.5 12.5l3.6 3.6 7.4-7.8"/></svg></div></div></li>
+      <li class="s4"><h3>Share the link</h3><p>Guests tap it and it opens in their browser. There is no app to install.</p>
+        <div class="pic" aria-hidden="true"><span class="msg card"><img src="media/rajwada.jpg" alt=""><b>Arjun and Saanvi, Jaipur</b><small>For Patel Family</small></span><span class="msg in">Opened the doors twice already</span><span class="msg in">We are coming!</span></div></li>
+    </ol>
+  </section>
+
+  <section class="order" id="order">
+    <div class="wrap order-in">
+      <form id="form" novalidate>
+        <h2>Order <em>your invitation</em></h2>
+        <div class="two">
+          <div><label for="odesign">Design</label><select id="odesign"></select></div>
+          <div><label for="oplan">Plan</label><select id="oplan"></select></div>
+        </div>
+        <div class="two">
+          <div><label for="o1">Bride’s name</label><input id="o1" type="text" maxlength="40" autocomplete="off"></div>
+          <div><label for="o2">Groom’s name</label><input id="o2" type="text" maxlength="40" autocomplete="off"></div>
+        </div>
+        <div class="two">
+          <div><label for="odate">Wedding date</label><input id="odate" type="date"></div>
+          <div><label for="ocity">City</label><input id="ocity" type="text" maxlength="60" autocomplete="off"></div>
+        </div>
+        <fieldset><legend>Languages</legend><div class="chips" id="olangs"></div><p class="note" id="olnote" aria-live="polite"></p></fieldset>
+      </form>
+      <aside aria-label="Your order">
+        <p class="total" id="total" aria-live="polite"></p>
+        <pre id="msg"></pre>
+        <a class="btn hot" id="send" target="_blank" rel="noopener">Open in WhatsApp</a>
+        <button class="btn line" type="button" id="copy">Copy message</button>
+        <p class="note" id="onote" aria-live="polite">WhatsApp opens with this message typed out. Nothing is sent until you press send.</p>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <a class="brand" href="#top"><img src="media/logo-wide-white.svg" alt="Prikenza" width="116" height="32"></a>
+  <p>© <span id="year">2026</span> Prikenza. All rights reserved.</p>
+  <p class="made">All couples, families and venues in the designs are made up.</p>
+</footer>
+
+<dialog id="live" aria-labelledby="live-name">
+  <div class="live-bar">
+    <b id="live-name"></b>
+    <a id="live-tab" target="_blank" rel="noopener">Open in a new tab</a>
+    <button type="button" id="live-close">Close</button>
+  </div>
+  <div class="live-body"></div>
+</dialog>
+
+<noscript><p class="wrap">Please turn on JavaScript to see the designs.</p></noscript>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
